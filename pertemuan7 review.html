@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <title>Review Sejawat</title>
+        <style>
+            table {border-collapse: collapse; width: 100%;}
+            th, td {border: 1px solid #999; padding: 8px; text-align: left;}
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Review Sejawat: Halaman Profil</h1>
+            <p>Penilaian memakai checklist yang sama untuk semua mahasiswa.</p>
+        </header>
+
+    <main>
+        <section>
+            <h2>Checklist penilaian</h2>
+            <table>
+                <tr>
+                    <th>Kriteria</th>
+                    <th>Pertanyaan</th>
+                    <th>Status</th>
+                    <th>Catatan lokasi</th>
+                </tr>
+                <tr>
+                    <td>Heading</td>
+                    <td>Satu h1 dan heading berjejeran?</td>
+                    <td>Lulus</td>
+                    <td>h1 "Aull" di header, h2 di tiap section.</td>
+                </tr>
+                <tr>
+                    <td>Alt</td>
+                    <td>Semua img punya alt bermakna?</td>
+                    <td>Belum</td>
+                    <td>Gambar di bawah footer: alt="Foto" terlalu umum.</td>
+                </tr>
+                <tr>
+                    <td>Label</td>
+                    <td>Semua input punya label</td>
+                    <td>Lulus</td>
+                    <td>Form pesan: label for="pesan" cocok dengan id textarea.</td>
+                </tr>
+                <tr>
+                    <td>Tautan</td>
+                    <td>Semua tautan berfungsi?</td>
+                    <td>Lulus</td>
+                    <td>Menu Tentang, Keahlian, Kontak menuju section yang benar.</td>
+                </tr>
+                <tr>
+                    <td>Landmark</td>
+                    <td>header/nav/main/footer dipakai?</td>
+                    <td>Belum</td>
+                    <td>Gambar, daftar, dan form berada di luar main, setelah footer.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Umpan balik</h2>
+            <p><strong>Pujian 1:</strong> Menu navigasi di header menuju ke tiap section lewat id, jadi pengunjung mudah berpindah bagian.</p>
+            <p><strong>Pujian 2:</strong> Textarea pada form punya label yang terhubung lewat for dan id, jadi jelas untuk pembaca layar.</p>
+            <p><strong>Perbaikan prioritas:</strong> Alt pada gambar hanya "Foto". Ganti dengan deskripsi isi gambar karena pengguna pembaca layar tidak mendapatkan informasi apa pun.</p>
+        </section>
+
+        <section>
+            <h2>Review butir prioritas</h2>
+            <p><strong>Sebelum:</strong></p>
+            <pre>&lt;img src="images/foto.jpeg" alt="Foto" width="320"&gt;</pre>
+            <p><strong>Sesudah:</strong></p>
+            <pre>&lt;img src="images/foto.jpeg" alt="Gedung Universitas Widya Gama Malang" width="320"&gt;</pre>
+            <p>Perubahan ini dilakukan di <code>pertemuan6 index.html</code> pada bagian yang sama (gambar di bawah footer).</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>@ 2026</p>
+    </footer>
+    </body>
+</html>
